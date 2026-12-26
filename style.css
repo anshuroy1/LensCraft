@@ -125,22 +125,3 @@
     opacity: 1;
 }
 
-@media screen and (max-width: 300px) {
-
-    .sidebar_menu {
-        width: 85vw;
-    }
-
-    .sidebar_menu .menu i,
-    .sidebar_menu .menu a {
-        font-size: 18px;
-    }
-
-    .sidebar_menu .logo a {
-        font-size: 18px;
-    }
-
-    .btn_one i {
-        font-size: 26px;
-    }
-}
